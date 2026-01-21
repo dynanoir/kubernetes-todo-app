@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  user.service.url: "http://user-service:8081"
+  app.environment: "production"
